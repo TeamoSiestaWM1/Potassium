@@ -1,0 +1,39 @@
+**********************************************************************
+** Visual Studio 2026 Developer Command Prompt v18.10.3
+** Copyright (c) 2026 Microsoft Corporation
+**********************************************************************
+[vcvarsall.bat] Environment initialized for: 'x64'
+-- Configuring done (0.2s)
+-- Generating done (0.1s)
+-- Build files have been written to: C:/Users/Yuki/Documents/OpXOyuApWKTlFzrV/reconstruction/build
+[1/4] Building CXX object CMakeFiles\potassium_native_stack.dir\vm\reserved_stack.cpp.obj
+[2/4] Linking CXX static library potassium_native_stack.lib
+[3/4] Building CXX object CMakeFiles\native-stack-check.dir\vm\check_reserved_stack.cpp.obj
+cl : Command line warning D9025 : overriding '/DNDEBUG' with '/UNDEBUG'
+[4/4] Linking CXX executable native-stack-check.exe
+Test project C:/Users/Yuki/Documents/OpXOyuApWKTlFzrV/reconstruction/build
+      Start  1: encoder
+ 1/10 Test  #1: encoder ..........................   Passed    0.00 sec
+      Start  2: compiler
+ 2/10 Test  #2: compiler .........................   Passed    0.00 sec
+      Start  3: filesystem
+ 3/10 Test  #3: filesystem .......................   Passed    0.01 sec
+      Start  4: vm-storage
+ 4/10 Test  #4: vm-storage .......................   Passed    0.00 sec
+      Start  5: native-reserved-stack
+ 5/10 Test  #5: native-reserved-stack ............   Passed    0.01 sec
+      Start  6: owned-vm-integration
+ 6/10 Test  #6: owned-vm-integration .............   Passed    0.01 sec
+      Start  7: console-headless
+ 7/10 Test  #7: console-headless .................   Passed    0.01 sec
+      Start  8: crypto
+ 8/10 Test  #8: crypto ...........................   Passed    0.01 sec
+      Start  9: http-loopback
+ 9/10 Test  #9: http-loopback ....................   Passed    0.60 sec
+      Start 10: drawing-offscreen
+10/10 Test #10: drawing-offscreen ................   Passed    0.02 sec
+
+100% tests passed, 0 tests failed out of 10
+
+Total Test time (real) =   0.68 sec
+Frontend built: 13 assets
